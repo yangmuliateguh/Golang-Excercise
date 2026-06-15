@@ -86,7 +86,7 @@ func SafeDivision(a, b int) (result int, err error) {
 	return
 }
 
-func main() {
+func fundamentals_lvl12() {
 	fmt.Printf("=== %s ===\n\n", appName)
 
 	// === 1 ===
